@@ -1,0 +1,14 @@
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\bin\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.exe
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\bin\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.deps.json
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\bin\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.runtimeconfig.json
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\bin\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.dll
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\bin\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.pdb
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.AssemblyInfoInputs.cache
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.AssemblyInfo.cs
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.csproj.CoreCompileInputs.cache
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.dll
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\refint\NetCoreAI.Project4_OpenAIChat.dll
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.pdb
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\NetCoreAI.Project4_OpenAIChat.genruntimeconfig.cache
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project4_OpenAIChat\obj\Debug\net9.0\ref\NetCoreAI.Project4_OpenAIChat.dll

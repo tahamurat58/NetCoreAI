@@ -1,0 +1,14 @@
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\bin\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.exe
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\bin\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.deps.json
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\bin\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.runtimeconfig.json
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\bin\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.dll
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\bin\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.pdb
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.AssemblyInfoInputs.cache
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.AssemblyInfo.cs
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.csproj.CoreCompileInputs.cache
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.dll
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\refint\NetCoreAI.Project5_GeminiApiGenerativeAI.dll
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.pdb
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\NetCoreAI.Project5_GeminiApiGenerativeAI.genruntimeconfig.cache
+C:\Users\WTAlb\OneDrive\Masaüstü\Home\Visual Studio 22\NetCoreAI\NetCoreAI.Project5_GeminiApiGenerativeAI\obj\Debug\net9.0\ref\NetCoreAI.Project5_GeminiApiGenerativeAI.dll
